@@ -51,9 +51,9 @@ window.ACADEMY = {
             { t: 'p', v: 'AIDA to najstarszy i najtrwalszy model: <b>Attention, Interest, Desire, Action</b>. Powstał w reklamie i opisuje drogę od zwrócenia uwagi do działania. Do dziś jest podstawą większości nagłówków, maili i reklam.' },
             { t: 'h', v: 'Jak działa AIDA' },
             { t: 'tbl', head: ['Etap', 'Zadanie', 'Przykład w B2B'], rows: [
-              ['Attention', 'zatrzymać na 3 sekundy', '„wasz rachunek za energię wzrósł o 40% w rok”'],
+              ['Attention', 'zatrzymać na 3 sekundy', '„wasz koszt obsługi wzrósł o 40% w rok”'],
               ['Interest', 'pokazać, że to o nim', '„tak samo u trzech firm z tej samej branży”'],
-              ['Desire', 'pokazać stan po zmianie', '„po instalacji koszt stały, nie zmienny”'],
+              ['Desire', 'pokazać stan po zmianie', '„po wdrożeniu koszt stały, nie zmienny”'],
               ['Action', 'jeden konkretny krok', '„rezerwuję czwartek 10:00?”']
             ] },
             { t: 'p', v: 'Obok AIDA funkcjonowały modele pięcio- i siedmiostopniowe, a w Polsce silnie zakorzenił się model sprzedaży telefonicznej z lat 90., oparty na skrypcie i presji czasu. Wiele osób do dziś utożsamia „profesjonalną sprzedaż” z tamtym stylem. To błąd: tamten styl działał, bo klient miał mniej informacji.' },
@@ -144,15 +144,15 @@ window.ACADEMY = {
         {
           n: '05',
           title: 'SPIN w praktyce B2B',
-          lede: 'Gotowe pytania do rozmowy o fotowoltaice, magazynach energii i usługach dla firm.',
+          lede: 'Gotowe pytania do rozmowy o wdrożeniu systemu i usługach dla firm.',
           blocks: [
             { t: 'p', v: 'SPIN jest łatwy do zrozumienia i trudny do wykonania, bo wymaga powstrzymania się od prezentacji. Poniżej konkretne pytania w układzie czterech etapów — do adaptacji na własną branżę.' },
-            { t: 'h', v: 'Fotowoltaika i magazyny energii (B2B)' },
+            { t: 'h', v: 'Wdrożenie systemu w firmie (B2B)' },
             { t: 'ul', v: [
-              '<b>S:</b> „Jak wygląda u was struktura zużycia — bardziej dzień czy wieczór?”',
-              '<b>P:</b> „Co was w rozliczeniu energii najbardziej zaskakuje?”',
-              '<b>I:</b> „Jeśli rachunek rośnie 10% rocznie, to przez pięć lat to dodatkowe 200 tysięcy. Planujecie to w budżecie?”',
-              '<b>N:</b> „Gdyby koszt energii był stały i przewidywalny, co by to zmieniło w planowaniu produkcji?”'
+              '<b>S:</b> „Jak wygląda u was rozkład zamówień w miesiącu — równo czy z pikami?”',
+              '<b>P:</b> „Co was w obsłudze zamówień najbardziej zaskakuje?”',
+              '<b>I:</b> „Jeśli koszt obsługi rośnie 10% rocznie, to przez pięć lat dodatkowe 200 tysięcy. Planujecie to w budżecie?”',
+              '<b>N:</b> „Gdyby koszt obsługi był stały i przewidywalny, co by to zmieniło w planowaniu pracy?”'
             ] },
             { t: 'h', v: 'Usługi i sprzedaż abonamentowa' },
             { t: 'ul', v: [
@@ -162,11 +162,11 @@ window.ACADEMY = {
               '<b>N:</b> „Gdyby ten obszar był zabezpieczony niezależnie od urlopów, co byście zyskali?”'
             ] },
             { t: 'scene', title: 'Scenka: pytanie I, które zmienia rozmowę', lines: [
-              { who: 'Handlowiec', cls: 'c', text: 'Ile dni w roku zdarza się przestój z powodu zasilania?' },
+              { who: 'Handlowiec', cls: 'c', text: 'Ile dni w roku zdarza się przestój z powodu awarii systemu?' },
               { who: 'Klient', cls: 'k', text: 'Może trzy, cztery.' },
               { who: 'Handlowiec', cls: 'c', text: 'A ile kosztuje jeden dzień przestoju w produkcji?' },
               { who: 'Klient', cls: 'k', text: 'Około 40 tysięcy.' },
-              { who: 'Handlowiec', cls: 'c', text: 'Czyli 120–160 tysięcy rocznie. To więcej niż koszt magazynu.' }
+              { who: 'Handlowiec', cls: 'c', text: 'Czyli 120–160 tysięcy rocznie. To więcej niż koszt całego wdrożenia.' }
             ], note: 'Handlowiec nie powiedział nic o produkcie. Klient sam policzył koszt problemu.' },
             { t: 'warn', v: '<b>Nie zadawaj pytań I w formie straszenia.</b> „A wie pan, ile pan traci?!” brzmi jak sprzedaż ubezpieczeń. Pytaj spokojnie, pozwól policzyć i nie komentuj z satysfakcją.' }
           ],
@@ -225,14 +225,14 @@ window.ACADEMY = {
           blocks: [
             { t: 'p', v: 'Badania Challenger Sale (CEB, 2011) pokazały coś niewygodnego: w złożonej sprzedaży B2B najlepsi nie są ani najbardziej relacyjni, ani najbardziej pracowici. Są tymi, którzy <b>zmieniają sposób myślenia klienta</b>. Model opisuje trzy zachowania.' },
             { t: 'tbl', head: ['Element', 'Co znaczy', 'Przykład'], rows: [
-              ['<b>Teach</b>', 'dać wgląd, którego klient nie ma', '„wasz koszt to nie energia, to szczyt poboru”'],
+              ['<b>Teach</b>', 'dać wgląd, którego klient nie ma', '„wasz koszt to nie cena, to liczba poprawek i zwrotów”'],
               ['<b>Tailor</b>', 'dopasować przekaz do roli i firmy', 'inne liczby dla produkcji, inne dla zarządu'],
-              ['<b>Take control</b>', 'prowadzić rozmowę o pieniądzach i decyzji', '„to nie jest temat na później, bo termin dotacji mija w marcu”']
+              ['<b>Take control</b>', 'prowadzić rozmowę o pieniądzach i decyzji', '„to nie jest temat na później, bo okno wdrożenia zamyka się w marcu”']
             ] },
             { t: 'p', v: 'Challenger jest szczególnie skuteczny tam, gdzie klient ma wiele opcji i nie widzi różnic. Wtedy wartość nie leży w produkcie, a w nowym sposobie patrzenia na problem.' },
             { t: 'warn', v: '<b>Cena Challengera:</b> wymaga realnej wiedzy eksperckiej. „Nauczanie” bez kompetencji brzmi jak arogancja. Drugie ryzyko: „take control” łatwo zamienia się w nacisk, który psuje relację długoterminową.' },
             { t: 'h', v: 'Jak to pogodzić z SPIN' },
-            { t: 'p', v: 'SPIN diagnozuje, Challenger konfrontuje. W praktyce: pytaniami SPIN odkrywasz problem, potem wprowadzasz wgląd („u większości firm w tej branży prawdziwy koszt to nie energia, a moc zamówiona”), a następnie wracasz do pytań N, żeby klient sam ocenił korzyść. Kolejność: diagnoza → wgląd → korzyść → decyzja.' },
+            { t: 'p', v: 'SPIN diagnozuje, Challenger konfrontuje. W praktyce: pytaniami SPIN odkrywasz problem, potem wprowadzasz wgląd („u większości firm w tej branży prawdziwy koszt to nie cena, a liczba poprawek”), a następnie wracasz do pytań N, żeby klient sam ocenił korzyść. Kolejność: diagnoza → wgląd → korzyść → decyzja.' },
             { t: 'quote', v: 'Klient nie potrzebuje kolejnej oferty. Potrzebuje kogoś, kto powie mu coś, czego nie wiedział, i zrobi to w jego interesie.' }
           ],
           key: [
@@ -242,7 +242,7 @@ window.ACADEMY = {
           ],
           quiz: {
             q: 'Klient porównuje trzy podobne oferty i nie widzi różnic. Który ruch jest challengerowy?',
-            opts: ['Obniżyć cenę', 'Pokazać wgląd: prawdziwy koszt to nie cena, a moc zamówiona i przestoje', 'Wysłać kolejną ofertę', 'Poprosić o spotkanie z prezesem'],
+            opts: ['Obniżyć cenę', 'Pokazać wgląd: prawdziwy koszt to nie cena, a liczba poprawek i przestoje', 'Wysłać kolejną ofertę', 'Poprosić o spotkanie z prezesem'],
             a: 1,
             why: 'Challenger zmienia kryterium porównania. Kiedy klient zaczyna liczyć inny koszt, podobne oferty przestają być porównywalne.'
           }
