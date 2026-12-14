@@ -22,3 +22,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Metoda to odpowiedź na sytuację', quote: 'Nie ma najlepszego modelu sprzedaży. Jest model dopasowany do stanu, w jakim jest klient.', n: 'Zamknięcie: znajomość historii sprzedaży ma wartość tylko wtedy, gdy pomaga wybrać metodę.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[1].fig = 'img/his-czas.svg';
+window.SLIDES.slides[1].cap = 'Pięć epok i jedno niezmienne zadanie: zmniejszać niepewność klienta.';
+window.SLIDES.slides[7].fig = 'img/his-teaching.svg';
+window.SLIDES.slides[7].cap = 'Sześć kroków commercial teaching. Oferta wchodzi dopiero na końcu.';
+window.SLIDES.slides[10].fig = 'img/his-spin.svg';
+window.SLIDES.slides[10].cap = 'SPIN czy Challenger — wybór wynika ze stanu klienta, nie z mody.';
