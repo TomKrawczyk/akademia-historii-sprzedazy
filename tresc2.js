@@ -181,3 +181,17 @@ Różnica: pierwsze ocenia osobę, drugie podważa założenie.
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '09': ['img/his-czas.svg', 'Pięć epok sprzedaży.'],
+    '10': ['img/his-teaching.svg', 'Sześć kroków commercial teaching.'],
+    '12': ['img/his-spin.svg', 'SPIN czy Challenger — wybór ze stanu klienta.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
