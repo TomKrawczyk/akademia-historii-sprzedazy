@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Historii Sprzedaży</title>
+    <link>https://tomkrawczyk.github.io/akademia-historii-sprzedazy/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Historii Sprzedaży. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-historii-sprzedazy/img/cover.png</url><title>Akademia Historii Sprzedaży</title><link>https://tomkrawczyk.github.io/akademia-historii-sprzedazy/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Od targu do call center</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/01-od-targu-do-call-center.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/01-od-targu-do-call-center.mp3" length="1054424" type="audio/mpeg"/>
+      <itunes:duration>2:12</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · AIDA i klasyczne modele</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/02-aida-i-klasyczne-modele.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/02-aida-i-klasyczne-modele.mp3" length="966680" type="audio/mpeg"/>
+      <itunes:duration>2:01</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · Siedem kroków sprzedaży</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/03-siedem-krokow-sprzedazy.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/03-siedem-krokow-sprzedazy.mp3" length="1138330" type="audio/mpeg"/>
+      <itunes:duration>2:22</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · SPIN: cztery rodzaje pytań</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/04-spin-cztery-rodzaje-pytan.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/04-spin-cztery-rodzaje-pytan.mp3" length="970908" type="audio/mpeg"/>
+      <itunes:duration>2:01</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · SPIN w praktyce B2B</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/05-spin-w-praktyce-b2b.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/05-spin-w-praktyce-b2b.mp3" length="1128724" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · Zasada 3x</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/06-zasada-3x.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/06-zasada-3x.mp3" length="1105674" type="audio/mpeg"/>
+      <itunes:duration>2:18</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Challenger Sale: uczyć, dopasować, przejąć kontrolę</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/07-challenger-sale-uczyc-dopasowac-przejac-kontrole.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/07-challenger-sale-uczyc-dopasowac-przejac-kontrole.mp3" length="1132409" type="audio/mpeg"/>
+      <itunes:duration>2:22</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Który model kiedy — i twój skrypt</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/08-ktory-model-kiedy-i-twoj-skrypt.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/08-ktory-model-kiedy-i-twoj-skrypt.mp3" length="1210918" type="audio/mpeg"/>
+      <itunes:duration>2:31</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Challenger Sale: co pokazały badania</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/09-challenger-sale-co-pokazay-badania.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/09-challenger-sale-co-pokazay-badania.mp3" length="1419238" type="audio/mpeg"/>
+      <itunes:duration>2:57</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · Commercial teaching: sześć kroków</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/10-commercial-teaching-szesc-krokow.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/10-commercial-teaching-szesc-krokow.mp3" length="1384293" type="audio/mpeg"/>
+      <itunes:duration>2:53</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · Napięcie konstruktywne i przejmowanie kontroli</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/11-napiecie-konstruktywne-i-przejmowanie-kontroli.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/11-napiecie-konstruktywne-i-przejmowanie-kontroli.mp3" length="1229744" type="audio/mpeg"/>
+      <itunes:duration>2:34</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Challenger kontra SPIN — i granice modelu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/12-challenger-kontra-spin-i-granice-modelu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-historii-sprzedazy/dist/audio/12-challenger-kontra-spin-i-granice-modelu.mp3" length="1321900" type="audio/mpeg"/>
+      <itunes:duration>2:45</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Historii Sprzedaży, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>
